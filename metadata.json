@@ -1,0 +1,6 @@
+{
+  "name": "OrthoIntel AI",
+  "description": "Intelligent Orthopedic Decision Support — Interactive clinical workstation prototype for multimodal medical imaging review, femoral neck fracture assessment, differential diagnosis, and evidence-based treatment planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
